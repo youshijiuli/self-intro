@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adrian Wren — Notes, Tools &amp; Work</title>
+    <meta
+      name="description"
+      content="Personal notes, small browser tools, and a static site built to stay readable."
+    />
+    <meta name="author" content="Adrian Wren" />
+    <meta name="theme-color" content="#FAFAF7" />
+    <meta name="color-scheme" content="light" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Adrian Wren" />
+    <meta property="og:title" content="Adrian Wren — Notes, Tools &amp; Work" />
+    <meta
+      property="og:description"
+      content="Notes, small tools and a bilingual static site. No backend, no tracking."
+    />
+    <meta property="og:image" content="./og-card.svg" />
+    <meta property="og:image:alt" content="Adrian Wren — Notes, Tools &amp; Work" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Adrian Wren — Notes, Tools &amp; Work" />
+    <meta
+      name="twitter:description"
+      content="Notes, small tools and a bilingual static site. No backend, no tracking."
+    />
+    <meta name="twitter:image" content="./og-card.svg" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- 字体非阻塞：外部 CSS 不可达时页面仍按系统字体立即渲染 -->
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+      />
+    </noscript>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="meta.skip"></a>
+
+    <header class="site-head">
+      <a class="monogram" href="#hero" aria-label="AW">AW</a>
+      <div class="lang" role="group" aria-label="Language" data-i18n-aria="meta.langLabel">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button type="button" data-lang="zh" aria-pressed="false">中</button>
+      </div>
+    </header>
+
+    <aside class="rail" aria-hidden="true"><span id="rail-label">01 / ABOUT</span></aside>
+
+    <main id="main">
+      <!-- ① Hero -->
+      <section class="section hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="hero-name" data-i18n="hero.name"></p>
+          <h1 id="hero-title" data-i18n="hero.headline"></h1>
+          <p class="hero-sub" data-i18n="hero.subline"></p>
+          <div class="actions">
+            <a
+              class="action-primary"
+              id="cv-link"
+              href="mailto:mysticat2001@163.com?subject=Request%20CV"
+              data-i18n="hero.requestCV"
+            ></a>
+            <a class="action" href="#contact" data-i18n="hero.contact"></a>
+          </div>
+        </div>
+        <svg
+          class="hero-figure"
+          viewBox="0 0 320 320"
+          role="img"
+          data-i18n-aria="hero.figureLabel"
+          aria-label="Abstract line figure: a coordinate grid with a converging curve."
+        >
+          <g stroke="#E3E1DC" stroke-width="1" fill="none">
+            <rect x="16" y="16" width="288" height="288" />
+            <path d="M16 88 H304 M16 160 H304 M16 232 H304 M88 16 V304 M160 16 V304 M232 16 V304" />
+            <path d="M16 52 H304 M16 124 H304 M16 196 H304 M16 268 H304 M52 16 V304 M124 16 V304 M196 16 V304 M268 16 V304" opacity="0.55" />
+          </g>
+          <g fill="#6B6B6B">
+            <circle cx="52" cy="52" r="1.2" /><circle cx="124" cy="52" r="1.2" /><circle cx="196" cy="52" r="1.2" /><circle cx="268" cy="52" r="1.2" />
+            <circle cx="52" cy="124" r="1.2" /><circle cx="124" cy="124" r="1.2" /><circle cx="196" cy="124" r="1.2" /><circle cx="268" cy="124" r="1.2" />
+            <circle cx="52" cy="196" r="1.2" /><circle cx="124" cy="196" r="1.2" /><circle cx="196" cy="196" r="1.2" /><circle cx="268" cy="196" r="1.2" />
+            <circle cx="52" cy="268" r="1.2" /><circle cx="124" cy="268" r="1.2" /><circle cx="196" cy="268" r="1.2" /><circle cx="268" cy="268" r="1.2" />
+          </g>
+          <path
+            d="M16 40 C 48 48, 60 210, 92 196 S 132 96, 160 128 S 196 176, 220 158 S 256 146, 280 152 S 298 154, 304 153"
+            fill="none"
+            stroke="#1A1A1A"
+            stroke-width="1.4"
+          />
+          <path d="M16 153 H304" fill="none" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="3 4" opacity="0.6" />
+        </svg>
+      </section>
+
+      <!-- ② About -->
+      <section class="section" id="about" aria-labelledby="about-title" data-rail="ABOUT">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <h2 id="about-title" data-i18n="about.title"></h2>
+          <span class="section-alt" data-i18n="about.alt"></span>
+        </div>
+        <div class="about-body" id="about-body"></div>
+      </section>
+
+      <!-- ③ Focus -->
+      <section class="section" id="focus" aria-labelledby="focus-title" data-rail="FOCUS">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <h2 id="focus-title" data-i18n="focus.title"></h2>
+          <span class="section-alt" data-i18n="focus.alt"></span>
+        </div>
+        <ul class="focus-list" id="focus-list"></ul>
+      </section>
+
+      <!-- ④ Live Demo -->
+      <section class="section" id="demo" aria-labelledby="demo-title" data-rail="LIVE DEMO">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2 id="demo-title" data-i18n="demo.title"></h2>
+          <span class="section-alt" data-i18n="demo.alt"></span>
+        </div>
+        <p class="demo-lead" data-i18n="demo.lead"></p>
+
+        <div class="demo-params">
+          <div class="param">
+            <label for="sentences" data-i18n="demo.params.sentences"></label>
+            <div class="param-row">
+              <input type="range" id="sentences" min="10" max="50" step="1" value="30" />
+              <output class="mono" id="sentences-out" for="sentences">30</output>
+            </div>
+          </div>
+          <div class="param">
+            <label for="maxLen" data-i18n="demo.params.maxLen"></label>
+            <div class="param-row">
+              <input type="range" id="maxLen" min="8" max="55" step="1" value="55" />
+              <output class="mono" id="maxLen-out" for="maxLen">55</output>
+            </div>
+          </div>
+          <div class="param">
+            <label for="bins" data-i18n="demo.params.bins"></label>
+            <div class="param-row">
+              <input type="range" id="bins" min="12" max="40" step="1" value="24" />
+              <output class="mono" id="bins-out" for="bins">24</output>
+            </div>
+          </div>
+        </div>
+
+        <dl class="demo-results">
+          <div><dt data-i18n="demo.results.mean"></dt><dd class="mono" id="res-mean">—</dd></div>
+          <div><dt data-i18n="demo.results.se"></dt><dd class="mono" id="res-se">—</dd></div>
+          <div><dt data-i18n="demo.results.ci"></dt><dd class="mono" id="res-ci">—</dd></div>
+          <div><dt data-i18n="demo.results.total"></dt><dd class="mono" id="res-total">—</dd></div>
+        </dl>
+
+        <figure class="chart-block">
+          <figcaption data-i18n="demo.charts.sequence"></figcaption>
+          <canvas id="chart-sequence" role="img" data-i18n-aria="demo.charts.sequence"></canvas>
+        </figure>
+        <figure class="chart-block">
+          <figcaption data-i18n="demo.charts.histogram"></figcaption>
+          <canvas id="chart-hist" role="img" data-i18n-aria="demo.charts.histogram"></canvas>
+        </figure>
+        <figure class="chart-block">
+          <figcaption data-i18n="demo.charts.convergence"></figcaption>
+          <canvas id="chart-conv" role="img" data-i18n-aria="demo.charts.convergence"></canvas>
+        </figure>
+
+        <div class="demo-notes" id="demo-notes"></div>
+      </section>
+
+      <!-- ⑤ Selected Projects -->
+      <section class="section" id="projects" aria-labelledby="projects-title" data-rail="PROJECTS">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2 id="projects-title" data-i18n="projects.title"></h2>
+          <span class="section-alt" data-i18n="projects.alt"></span>
+        </div>
+        <div class="project-list" id="project-list"></div>
+      </section>
+
+      <!-- ⑥ Notes -->
+      <section class="section" id="notes" aria-labelledby="notes-title" data-rail="NOTES">
+        <div class="section-head">
+          <span class="section-num">05</span>
+          <h2 id="notes-title" data-i18n="notes.title"></h2>
+          <span class="section-alt" data-i18n="notes.alt"></span>
+        </div>
+        <ol class="notes-list" id="notes-list"></ol>
+      </section>
+
+      <!-- ⑦ Contact -->
+      <section class="section" id="contact" aria-labelledby="contact-title" data-rail="CONTACT">
+        <div class="section-head">
+          <span class="section-num">06</span>
+          <h2 id="contact-title" data-i18n="contact.title"></h2>
+          <span class="section-alt" data-i18n="contact.alt"></span>
+        </div>
+        <p class="contact-cta" data-i18n="contact.cta"></p>
+        <p class="contact-lines">
+          <span class="contact-label" data-i18n="contact.emailLabel"></span>
+          <a class="link-accent mono" id="contact-email" href="mailto:mysticat2001@163.com">mysticat2001@163.com</a>
+        </p>
+        <p class="contact-lines">
+          <a
+            class="action-primary"
+            id="cv-link-2"
+            href="mailto:mysticat2001@163.com?subject=Request%20CV"
+            data-i18n="contact.requestCV"
+          ></a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <span data-i18n="footer.updated"></span>
+      <span data-i18n="footer.signature"></span>
+      <span data-i18n="footer.note"></span>
+    </footer>
+
+    <noscript>
+      <p class="noscript">This page renders its bilingual copy from content.js; please enable JavaScript.</p>
+    </noscript>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
